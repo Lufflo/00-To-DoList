@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  margin: 0;
+  background: #ffee8c;
+  font-family: system-ui;
+  display: grid;
+  place-content: center;
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* 
+.App {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+ */

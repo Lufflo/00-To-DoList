@@ -1,0 +1,98 @@
+.td-container {
+    border-radius: 10px;
+    background-color: #284222;
+    min-height: 50vh ;
+    min-width: 50vh;
+
+}
+
+
+
+.td-header {
+
+    margin-bottom: 25px;
+
+
+
+}
+
+
+
+
+
+.td-header-title {
+
+    position: static;         
+
+    font-size: 6px;
+
+    justify-self: end;
+
+    gap: 5px;
+
+    margin: 10px;
+
+    max-width: max-content;
+
+    max-height: min-content;
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+.td-header-title {
+
+    font-size: 7px;
+
+    display: grid;
+
+}
+
+
+
+.td-title {
+
+    text-align: center;
+
+    color: #284222;
+
+    background-color: #ffffff;
+
+    padding: 20px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+.td-section {
+
+
+    font-size: 20px;
+    display: flex;
+    min-height: max-content;
+}
+
+
+
+.td-list-items {
+
+    gap: 15px;
+
+}
+
+
+
+
+
+
+
+

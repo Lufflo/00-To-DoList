@@ -1,0 +1,10 @@
+.td-input-item {
+    background-color: #dad8d8bd;
+    flex-direction: column;
+    margin-bottom: 10px;
+    border: 1px solid black;
+    border-radius: 5px;
+    color: white;
+    width: 100%;
+    
+}

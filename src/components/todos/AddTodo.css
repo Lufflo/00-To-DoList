@@ -1,0 +1,20 @@
+.td-button {
+
+    cursor: pointer;
+    border: 0;
+    border-radius: 999px;
+    padding: 5px 0px 5px 0px;
+    font-size: 12px;
+    font-weight: bold;
+    border: 1px solid #000;
+    transition: .3s ease background-color;
+    align-items: center;
+
+}
+
+
+
+.td-button:hover {
+    background-color: #acacac;
+
+}
